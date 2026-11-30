@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-11-27T15:09:26.558Z",
+ "generatedAt": "2026-11-30T17:11:47.146Z",
  "entries": [
   {
    "name": "mindspore",
@@ -519,7 +519,7 @@
   {
    "name": "node",
    "maintainer": "nodejs",
-   "lastCommit": "2026-11-27T13:33:24Z",
+   "lastCommit": "2026-11-30T15:35:07Z",
    "license": "MIT",
    "description": "Node.js JavaScript runtime ✨🐢🚀✨",
    "avatar": "https://avatars.githubusercontent.com/u/9950313?v=4",
@@ -742,14 +742,14 @@
      "url": "https://github.com/RaisinTen"
     },
     {
-     "login": "MoLow",
-     "avatar": "https://avatars.githubusercontent.com/u/8221854?v=4",
-     "url": "https://github.com/MoLow"
-    },
-    {
      "login": "LiviaMedeiros",
      "avatar": "https://avatars.githubusercontent.com/u/74449973?v=4",
      "url": "https://github.com/LiviaMedeiros"
+    },
+    {
+     "login": "MoLow",
+     "avatar": "https://avatars.githubusercontent.com/u/8221854?v=4",
+     "url": "https://github.com/MoLow"
     },
     {
      "login": "Fishrock123",
@@ -917,14 +917,19 @@
      "url": "https://github.com/bzoz"
     },
     {
+     "login": "VoltrexKeyva",
+     "avatar": "https://avatars.githubusercontent.com/u/62040526?v=4",
+     "url": "https://github.com/VoltrexKeyva"
+    },
+    {
      "login": "jbergstroem",
      "avatar": "https://avatars.githubusercontent.com/u/176984?v=4",
      "url": "https://github.com/jbergstroem"
     },
     {
-     "login": "VoltrexKeyva",
-     "avatar": "https://avatars.githubusercontent.com/u/62040526?v=4",
-     "url": "https://github.com/VoltrexKeyva"
+     "login": "ShogunPanda",
+     "avatar": "https://avatars.githubusercontent.com/u/201101?v=4",
+     "url": "https://github.com/ShogunPanda"
     },
     {
      "login": "maclover7",
@@ -940,11 +945,6 @@
      "login": "ruyadorno",
      "avatar": "https://avatars.githubusercontent.com/u/220900?v=4",
      "url": "https://github.com/ruyadorno"
-    },
-    {
-     "login": "ShogunPanda",
-     "avatar": "https://avatars.githubusercontent.com/u/201101?v=4",
-     "url": "https://github.com/ShogunPanda"
     },
     {
      "login": "gibfahn",
@@ -1002,14 +1002,14 @@
      "url": "https://github.com/mmalecki"
     },
     {
-     "login": "jakecastelli",
-     "avatar": "https://avatars.githubusercontent.com/u/38635403?v=4",
-     "url": "https://github.com/jakecastelli"
-    },
-    {
      "login": "inoway46",
      "avatar": "https://avatars.githubusercontent.com/u/65857152?v=4",
      "url": "https://github.com/inoway46"
+    },
+    {
+     "login": "jakecastelli",
+     "avatar": "https://avatars.githubusercontent.com/u/38635403?v=4",
+     "url": "https://github.com/jakecastelli"
     },
     {
      "login": "edsadr",
@@ -1017,13 +1017,13 @@
      "url": "https://github.com/edsadr"
     }
    ],
-   "contributorTotal": 4575,
+   "contributorTotal": 4584,
    "reasons": {}
   },
   {
    "name": "gitlab-runner",
    "maintainer": "GitLab.org",
-   "lastCommit": "2026-11-27T19:02:02.000+05:30",
+   "lastCommit": "2026-11-30T11:17:46.000-05:00",
    "license": "MIT",
    "description": "GitLab Runner is the open source project that is used to run your CI/CD jobs and send the results back to GitLab",
    "avatar": "https://gitlab.com/uploads/-/system/group/avatar/9970/project_avatar.png?v=1750616408",
@@ -1111,17 +1111,12 @@
      "url": null
     },
     {
-     "login": "Filip Aleksic",
-     "avatar": null,
-     "url": null
-    },
-    {
      "login": "Vishal Tak",
      "avatar": null,
      "url": null
     },
     {
-     "login": "Evan Read",
+     "login": "Filip Aleksic",
      "avatar": null,
      "url": null
     },
@@ -1132,6 +1127,11 @@
     },
     {
      "login": "Love Bhardwaj",
+     "avatar": null,
+     "url": null
+    },
+    {
+     "login": "Evan Read",
      "avatar": null,
      "url": null
     },
@@ -1216,6 +1216,11 @@
      "url": null
     },
     {
+     "login": "Justin Farmiloe",
+     "avatar": null,
+     "url": null
+    },
+    {
      "login": "Vikrant Singh Parihar",
      "avatar": null,
      "url": null
@@ -1271,17 +1276,17 @@
      "url": null
     },
     {
+     "login": "Reet Singh",
+     "avatar": null,
+     "url": null
+    },
+    {
      "login": "Abdul Moiz",
      "avatar": null,
      "url": null
     },
     {
      "login": "Emmanuel 326",
-     "avatar": null,
-     "url": null
-    },
-    {
-     "login": "Justin Farmiloe",
      "avatar": null,
      "url": null
     },
@@ -1312,11 +1317,6 @@
     },
     {
      "login": "Toon Claes",
-     "avatar": null,
-     "url": null
-    },
-    {
-     "login": "Reet Singh",
      "avatar": null,
      "url": null
     },
@@ -1367,11 +1367,6 @@
     },
     {
      "login": "Kai McGregor",
-     "avatar": null,
-     "url": null
-    },
-    {
-     "login": "Achilleas Pipinellis",
      "avatar": null,
      "url": null
     },
@@ -1471,11 +1466,6 @@
      "url": null
     },
     {
-     "login": "Caleb Williamson",
-     "avatar": null,
-     "url": null
-    },
-    {
      "login": "Julian Paul Dasmarinas",
      "avatar": null,
      "url": null
@@ -1497,6 +1487,11 @@
     },
     {
      "login": "Marcin Sedlak-Jakubowski",
+     "avatar": null,
+     "url": null
+    },
+    {
+     "login": "Achilleas Pipinellis",
      "avatar": null,
      "url": null
     },
@@ -1527,6 +1522,11 @@
     },
     {
      "login": "Katrin Leinweber",
+     "avatar": null,
+     "url": null
+    },
+    {
+     "login": "Joe Randazzo",
      "avatar": null,
      "url": null
     }
@@ -1724,18 +1724,18 @@
     },
     {
      "login": "Margaret_wangrui",
-     "avatar": null,
-     "url": null
+     "avatar": "https://foruda.gitee.com/avatar/1677074276658271905/7379189_margaret_wangrui_1588991307.png",
+     "url": "https://gitee.com/Margaret_wangrui"
     },
     {
      "login": "ZPaC",
-     "avatar": null,
-     "url": null
+     "avatar": "https://foruda.gitee.com/avatar/1676934766732241498/901397_zpac_1586786423.png",
+     "url": "https://gitee.com/zpac"
     },
     {
      "login": "yanghaoran",
-     "avatar": null,
-     "url": null
+     "avatar": "https://gitee.com/assets/no_portrait.png",
+     "url": "https://gitee.com/YangHaoRan"
     },
     {
      "login": "gaoyong10",
@@ -2208,7 +2208,7 @@
      "url": "https://gitee.com/lzk"
     }
    ],
-   "contributorTotal": 1441,
+   "contributorTotal": 100,
    "reasons": {}
   },
   {
@@ -2262,12 +2262,12 @@
      "url": null
     },
     {
-     "login": "灵活的胖子",
+     "login": "⁷",
      "avatar": null,
      "url": null
     },
     {
-     "login": "⁷",
+     "login": "koi.",
      "avatar": null,
      "url": null
     }
